@@ -88,7 +88,7 @@ No key is required for deterministic mode. For OpenAI, edit local `.env` and res
 
 ```dotenv
 OPENAI_API_KEY=YOUR_LOCAL_KEY
-OPENAI_MODEL=gpt-4o-mini
+OPENAI_MODEL=gpt-6-luna
 ```
 
 Legacy `LLM_API_KEY`, `LLM_MODEL` and `LLM_CHAT_URL` take precedence over OpenAI defaults. Process environment values override `.env`. The default endpoint is `https://api.openai.com/v1/chat/completions`; use a model supporting structured output. Never commit `.env`.
