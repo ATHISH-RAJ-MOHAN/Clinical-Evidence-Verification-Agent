@@ -1,0 +1,4 @@
+{
+  "north": {"freshness_hours": 30},
+  "south": {"freshness_hours": 24}
+}

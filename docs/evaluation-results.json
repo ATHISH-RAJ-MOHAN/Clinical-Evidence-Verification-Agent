@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-12-15T02:22:36.313010+00:00",
+  "mode": "deterministic",
+  "cases": 8,
+  "retrieval_exact_match": {
+    "correct": 8,
+    "total": 8,
+    "rate": 1.0
+  },
+  "citation_correctness": {
+    "correct": 15,
+    "total": 15,
+    "rate": 1.0
+  },
+  "unsupported_claim_rejection": {
+    "rejected": 8,
+    "injected": 8,
+    "rate": 1.0
+  },
+  "data_quality_recall": {
+    "detected": 7,
+    "expected": 7,
+    "rate": 1.0
+  },
+  "workflow_latency_ms": {
+    "mean": 1.433,
+    "max": 1.712
+  },
+  "limitations": "Eight curated synthetic cases. Exact-set retrieval; exact quote and timestamp citations; one unknown-source claim per case. Recall is not specificity. No clinical accuracy or live LLM quality measured. Latency excludes final report validation and database persistence.",
+  "details": [
+    {
+      "alert": "A-101",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 0,
+      "detected_expected_issue_count": 0,
+      "latency_ms": 1.425
+    },
+    {
+      "alert": "A-102",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 1,
+      "detected_expected_issue_count": 1,
+      "latency_ms": 1.326
+    },
+    {
+      "alert": "A-103",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 1,
+      "detected_expected_issue_count": 1,
+      "latency_ms": 1.276
+    },
+    {
+      "alert": "A-104",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 1,
+      "detected_expected_issue_count": 1,
+      "latency_ms": 1.131
+    },
+    {
+      "alert": "A-105",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 0,
+      "detected_expected_issue_count": 0,
+      "latency_ms": 1.465
+    },
+    {
+      "alert": "A-106",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 1,
+      "detected_expected_issue_count": 1,
+      "latency_ms": 1.712
+    },
+    {
+      "alert": "A-107",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 1,
+      "detected_expected_issue_count": 1,
+      "latency_ms": 1.547
+    },
+    {
+      "alert": "A-108",
+      "retrieval_exact_match": true,
+      "expected_issue_count": 2,
+      "detected_expected_issue_count": 2,
+      "latency_ms": 1.584
+    }
+  ]
+}
